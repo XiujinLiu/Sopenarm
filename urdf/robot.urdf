@@ -1,0 +1,893 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/d348afe2b42f430201bdc616/w/a2c3bebde9baca5c0095222c/e/d0e0ccfd6406d9685e487b6a -->
+<robot name="urdf">
+  <!-- Link document -->
+  <link name="document">
+    <inertial>
+      <origin xyz="0.183499 -0.136532 0.280423" rpy="0 0 0"/>
+      <mass value="0.316957"/>
+      <inertia ixx="9.34308e-05" ixy="2.07659e-08" ixz="-5.51672e-09" iyy="7.97631e-05" iyz="6.39436e-07" izz="5.07847e-05"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1 -->
+    <visual>
+      <origin xyz="0.183572 -0.136852 0.278279" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.183572 -0.136852 0.278279" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document -->
+    <visual>
+      <origin xyz="0.199909 -0.171373 0.462347" rpy="-1.5708 -4.70081e-14 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document.stl"/>
+      </geometry>
+      <material name="document_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.199909 -0.171373 0.462347" rpy="-1.5708 -4.70081e-14 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_2 -->
+  <link name="document_2">
+    <inertial>
+      <origin xyz="1.44344e-05 -0.0144216 -0.0224142" rpy="0 0 0"/>
+      <mass value="0.348414"/>
+      <inertia ixx="0.000174677" ixy="6.24311e-08" ixz="7.91413e-08" iyy="0.000119263" iyz="-3.11207e-06" izz="9.62667e-05"/>
+    </inertial>
+    <!-- Part document_2 -->
+    <visual>
+      <origin xyz="0.0823468 -0.04402 -0.138558" rpy="1.5708 7.66719e-17 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__2.stl"/>
+      </geometry>
+      <material name="document_2_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0823468 -0.04402 -0.138558" rpy="1.5708 7.66719e-17 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__2.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_2 -->
+    <visual>
+      <origin xyz="0 -0.0125 -0.0187" rpy="-2.10296e-16 -3.33067e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_2_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.0125 -0.0187" rpy="-2.10296e-16 -3.33067e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_3 -->
+  <link name="document_3">
+    <inertial>
+      <origin xyz="0.015317 -0.00851468 -0.0178158" rpy="0 0 0"/>
+      <mass value="0.355355"/>
+      <inertia ixx="0.000236635" ixy="1.73762e-05" ixz="1.72835e-06" iyy="0.000114606" iyz="7.75875e-06" izz="0.000265538"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_3 -->
+    <visual>
+      <origin xyz="0.0125 -5.18062e-10 -0.0187" rpy="2.63678e-16 4.40425e-17 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0125 -5.18062e-10 -0.0187" rpy="2.63678e-16 4.40425e-17 3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_3 -->
+    <visual>
+      <origin xyz="0.041238 0.0528243 0.0179063" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/document__3.stl"/>
+      </geometry>
+      <material name="document_3_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.041238 0.0528243 0.0179063" rpy="-3.14159 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/document__3.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_4 -->
+  <link name="document_4">
+    <inertial>
+      <origin xyz="1.20636e-05 -0.0143244 -0.0202532" rpy="0 0 0"/>
+      <mass value="0.337303"/>
+      <inertia ixx="0.000122814" ixy="5.63019e-08" ixz="2.533e-08" iyy="7.29849e-05" iyz="-1.03623e-06" izz="8.99168e-05"/>
+    </inertial>
+    <!-- Part document_4 -->
+    <visual>
+      <origin xyz="0.115589 -0.043904 0.132314" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/document__4.stl"/>
+      </geometry>
+      <material name="document_4_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.115589 -0.043904 0.132314" rpy="-1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/document__4.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_4 -->
+    <visual>
+      <origin xyz="8.04912e-16 -0.0125 -0.0187" rpy="6.12323e-17 1.06577e-15 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_4_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="8.04912e-16 -0.0125 -0.0187" rpy="6.12323e-17 1.06577e-15 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_5 -->
+  <link name="document_5">
+    <inertial>
+      <origin xyz="-0.000321842 -0.0140477 -0.0179418" rpy="0 0 0"/>
+      <mass value="0.313937"/>
+      <inertia ixx="8.93087e-05" ixy="8.21762e-07" ixz="1.25285e-07" iyy="4.94369e-05" iyz="3.41886e-07" izz="7.64803e-05"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_5 -->
+    <visual>
+      <origin xyz="0 -0.0125 -0.0177" rpy="-3.14159 4.0282e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_5_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.0125 -0.0177" rpy="-3.14159 4.0282e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_5 -->
+    <visual>
+      <origin xyz="-0.017337 -0.108218 -0.194678" rpy="1.5708 4.0282e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document__5.stl"/>
+      </geometry>
+      <material name="document_5_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.017337 -0.108218 -0.194678" rpy="1.5708 4.0282e-16 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document__5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_6 -->
+  <link name="document_6">
+    <inertial>
+      <origin xyz="9.7526e-05 -0.360052 -0.212296" rpy="0 0 0"/>
+      <mass value="3.57986"/>
+      <inertia ixx="0.3561" ixy="-1.07392e-05" ixz="1.26185e-05" iyy="0.0623272" iyz="-8.67362e-18" izz="0.319653"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_6 -->
+    <visual>
+      <origin xyz="1.822e-09 -0.0124997 -0.0186995" rpy="9.59299e-18 -7.5995e-17 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_6_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.822e-09 -0.0124997 -0.0186995" rpy="9.59299e-18 -7.5995e-17 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_7 -->
+    <visual>
+      <origin xyz="0.000224813 -0.0124997 -0.405891" rpy="-3.14159 -7.5995e-17 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_7_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000224813 -0.0124997 -0.405891" rpy="-3.14159 -7.5995e-17 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_6 -->
+    <visual>
+      <origin xyz="0.162881 -0.0662714 -0.385296" rpy="3.14159 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__6.stl"/>
+      </geometry>
+      <material name="document_6_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.162881 -0.0662714 -0.385296" rpy="3.14159 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__6.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_7 -->
+    <visual>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__7.stl"/>
+      </geometry>
+      <material name="document_7_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__7.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_8 -->
+    <visual>
+      <origin xyz="0.837821 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__8.stl"/>
+      </geometry>
+      <material name="document_8_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837821 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__8.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_9 -->
+    <visual>
+      <origin xyz="0.837821 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__9.stl"/>
+      </geometry>
+      <material name="document_9_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837821 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__9.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_10 -->
+    <visual>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__10.stl"/>
+      </geometry>
+      <material name="document_10_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__10.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_11 -->
+    <visual>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__11.stl"/>
+      </geometry>
+      <material name="document_11_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.837844 -0.632968 -1.50475" rpy="1.5708 -9.59299e-18 -3.14159"/>
+      <geometry>
+        <mesh filename="package://assets/document__11.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_12 -->
+    <visual>
+      <origin xyz="-0.170126 -0.0656971 -0.0422955" rpy="7.59949e-17 9.59299e-18 9.39456e-18"/>
+      <geometry>
+        <mesh filename="package://assets/document__12.stl"/>
+      </geometry>
+      <material name="document_12_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.170126 -0.0656971 -0.0422955" rpy="7.59949e-17 9.59299e-18 9.39456e-18"/>
+      <geometry>
+        <mesh filename="package://assets/document__12.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_7 -->
+  <link name="document_7">
+    <inertial>
+      <origin xyz="0.000857645 0.000227714 -0.0318937" rpy="0 0 0"/>
+      <mass value="0.313937"/>
+      <inertia ixx="7.65702e-05" ixy="1.89261e-07" ixz="5.88267e-07" iyy="8.93655e-05" iyz="8.09201e-07" izz="4.9405e-05"/>
+    </inertial>
+    <!-- Part document_13 -->
+    <visual>
+      <origin xyz="-0.141993 0.0172457 -0.197613" rpy="1.5708 -1.20748e-32 -1.2326e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__13.stl"/>
+      </geometry>
+      <material name="document_13_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.141993 0.0172457 -0.197613" rpy="1.5708 -1.20748e-32 -1.2326e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__13.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_8 -->
+    <visual>
+      <origin xyz="0.000681966 -9.44241e-05 -0.0334532" rpy="2.77556e-16 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_8_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000681966 -9.44241e-05 -0.0334532" rpy="2.77556e-16 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_8 -->
+  <link name="document_8">
+    <inertial>
+      <origin xyz="-0.0446394 0.000102799 0.0206869" rpy="0 0 0"/>
+      <mass value="0.337303"/>
+      <inertia ixx="9.00277e-05" ixy="2.77361e-08" ixz="1.40418e-06" iyy="0.000123616" iyz="-5.67427e-08" izz="7.36756e-05"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_9 -->
+    <visual>
+      <origin xyz="-0.0463026 0.000114864 0.0225312" rpy="-4.88672e-30 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_9_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0463026 0.000114864 0.0225312" rpy="-4.88672e-30 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_14 -->
+    <visual>
+      <origin xyz="-0.185466 -0.116445 -0.00459969" rpy="-3.73566e-32 -3.7128e-42 -2.13385e-33"/>
+      <geometry>
+        <mesh filename="package://assets/document__14.stl"/>
+      </geometry>
+      <material name="document_14_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.185466 -0.116445 -0.00459969" rpy="-3.73566e-32 -3.7128e-42 -2.13385e-33"/>
+      <geometry>
+        <mesh filename="package://assets/document__14.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_9 -->
+  <link name="document_9">
+    <inertial>
+      <origin xyz="-0.000884053 -0.0141608 -0.0810472" rpy="0 0 0"/>
+      <mass value="0.355356"/>
+      <inertia ixx="0.000265542" ixy="1.72838e-06" ixz="7.75873e-06" iyy="0.000236638" iyz="1.73754e-05" izz="0.000114607"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_10 -->
+    <visual>
+      <origin xyz="1.1019e-07 -0.0113439 -0.089562" rpy="-1.5708 -2.82525e-30 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_10_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.1019e-07 -0.0113439 -0.089562" rpy="-1.5708 -2.82525e-30 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_15 -->
+    <visual>
+      <origin xyz="-0.090815 -0.0400819 0.0386385" rpy="-1.5708 -3.12758e-33 -1.18852e-31"/>
+      <geometry>
+        <mesh filename="package://assets/document__15.stl"/>
+      </geometry>
+      <material name="document_15_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.090815 -0.0400819 0.0386385" rpy="-1.5708 -3.12758e-33 -1.18852e-31"/>
+      <geometry>
+        <mesh filename="package://assets/document__15.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_10 -->
+  <link name="document_10">
+    <inertial>
+      <origin xyz="4.49641e-05 -0.0668905 0.0157929" rpy="0 0 0"/>
+      <mass value="0.348414"/>
+      <inertia ixx="0.000174688" ixy="7.91399e-08" ixz="6.24759e-08" iyy="9.62771e-05" iyz="-3.12436e-06" izz="0.000119263"/>
+    </inertial>
+    <!-- Part document_16 -->
+    <visual>
+      <origin xyz="-0.0483666 0.0523694 0.0454005" rpy="3.14159 1.30412e-31 -2.67469e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__16.stl"/>
+      </geometry>
+      <material name="document_16_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0483666 0.0523694 0.0454005" rpy="3.14159 1.30412e-31 -2.67469e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__16.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_11 -->
+    <visual>
+      <origin xyz="5.93984e-05 -0.0706048 0.0138692" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_11_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="5.93984e-05 -0.0706048 0.0138692" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_11 -->
+  <link name="document_11">
+    <inertial>
+      <origin xyz="-0.00526113 0.000772032 -0.0342967" rpy="0 0 0"/>
+      <mass value="0.316957"/>
+      <inertia ixx="7.98943e-05" ixy="6.04184e-09" ixz="1.00183e-06" iyy="9.34999e-05" iyz="-6.52551e-09" izz="5.07219e-05"/>
+    </inertial>
+    <!-- Part document_17 -->
+    <visual>
+      <origin xyz="-0.0994379 0.0171881 -0.197533" rpy="1.5708 -0 4.13775e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__17.stl"/>
+      </geometry>
+      <material name="document_17_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0994379 0.0171881 -0.197533" rpy="1.5708 -0 4.13775e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__17.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_12 -->
+    <visual>
+      <origin xyz="-0.00550901 0.000844212 -0.0364532" rpy="-4.13775e-32 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_12_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00550901 0.000844212 -0.0364532" rpy="-4.13775e-32 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_12 -->
+  <link name="document_12">
+    <inertial>
+      <origin xyz="0.0442 0.000546007 0.00727979" rpy="0 0 0"/>
+      <mass value="0.315538"/>
+      <inertia ixx="4.99022e-05" ixy="-1.99202e-07" ixz="-2.77342e-06" iyy="8.35713e-05" iyz="-5.03616e-08" izz="9.77029e-05"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_13 -->
+    <visual>
+      <origin xyz="0.0466458 0.000992424 0.00751155" rpy="1.5708 -6.69854e-32 6.6252e-32"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_13_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0466458 0.000992424 0.00751155" rpy="1.5708 -6.69854e-32 6.6252e-32"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_18 -->
+    <visual>
+      <origin xyz="-0.0140421 -0.172565 -0.00900047" rpy="1.74877e-31 -6.69854e-32 6.6252e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__18.stl"/>
+      </geometry>
+      <material name="document_18_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0140421 -0.172565 -0.00900047" rpy="1.74877e-31 -6.69854e-32 6.6252e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__18.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_13 -->
+  <link name="document_13">
+    <inertial>
+      <origin xyz="-0.0531281 0.0114319 0.0174687" rpy="0 0 0"/>
+      <mass value="0.415741"/>
+      <inertia ixx="0.000482219" ixy="0.00017903" ixz="-4.72891e-05" iyy="0.000277412" iyz="6.67829e-05" izz="0.000575681"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_14 -->
+    <visual>
+      <origin xyz="-0.0463026 -0.000114864 0.02252" rpy="4.31408e-32 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_14_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0463026 -0.000114864 0.02252" rpy="4.31408e-32 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_19 -->
+    <visual>
+      <origin xyz="-0.105851 -0.017899 -0.00900005" rpy="1.9305e-31 -6.93335e-32 4.31408e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__19.stl"/>
+      </geometry>
+      <material name="document_19_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.105851 -0.017899 -0.00900005" rpy="1.9305e-31 -6.93335e-32 4.31408e-32"/>
+      <geometry>
+        <mesh filename="package://assets/document__19.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_14 -->
+  <link name="document_14">
+    <inertial>
+      <origin xyz="-0.00349195 -0.017924 -0.0156057" rpy="0 0 0"/>
+      <mass value="0.0141215"/>
+      <inertia ixx="5.65447e-06" ixy="-5.59704e-07" ixz="-2.07653e-07" iyy="2.99881e-06" iyz="-2.02265e-06" izz="5.17693e-06"/>
+    </inertial>
+    <!-- Part document_20 -->
+    <visual>
+      <origin xyz="-0.162381 0.174399 3.51857e-13" rpy="-3.14159 5.54381e-17 -0.139626"/>
+      <geometry>
+        <mesh filename="package://assets/document__20.stl"/>
+      </geometry>
+      <material name="document_20_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.162381 0.174399 3.51857e-13" rpy="-3.14159 5.54381e-17 -0.139626"/>
+      <geometry>
+        <mesh filename="package://assets/document__20.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from document_13 to document_14 -->
+  <joint name="JR7_b" type="revolute">
+    <origin xyz="-0.0650026 -0.000114864 0.03502" rpy="-3.14159 -1.5708 0"/>
+    <parent link="document_13"/>
+    <child link="document_14"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="0" upper="0.925025"/>
+  </joint>
+  <!-- Joint from document_12 to document_13 -->
+  <joint name="JR7" type="revolute">
+    <origin xyz="0.0591458 0.0186924 0.00751155" rpy="-1.5708 -5.72119e-18 -3.14159"/>
+    <parent link="document_12"/>
+    <child link="document_13"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_11 to document_12 -->
+  <joint name="JR6" type="revolute">
+    <origin xyz="0.013191 0.000844212 -0.0489532" rpy="-3.14159 1.5708 0"/>
+    <parent link="document_11"/>
+    <child link="document_12"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-0.785398" upper="0.785398"/>
+  </joint>
+  <!-- Joint from document_10 to document_11 -->
+  <joint name="JR5" type="revolute">
+    <origin xyz="5.93984e-05 -0.0893048 0.00136922" rpy="-1.5708 -9.22774e-30 7.18607e-32"/>
+    <parent link="document_10"/>
+    <child link="document_11"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_9 to document_10 -->
+  <joint name="JR4" type="revolute">
+    <origin xyz="-0.0186999 0.00115613 -0.089562" rpy="1.5708 -1.19958e-29 1.5708"/>
+    <parent link="document_9"/>
+    <child link="document_10"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="0" upper="2.35619"/>
+  </joint>
+  <!-- Joint from document_8 to document_9 -->
+  <joint name="JR3" type="revolute">
+    <origin xyz="-0.0650026 0.000114864 0.0350312" rpy="1.5708 2.25711e-15 1.5708"/>
+    <parent link="document_8"/>
+    <child link="document_9"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_7 to document_8 -->
+  <joint name="JR2" type="revolute">
+    <origin xyz="-0.017018 -9.44241e-05 -0.0459532" rpy="-1.5708 1.56227e-16 -1.5708"/>
+    <parent link="document_7"/>
+    <child link="document_8"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-3.31613" upper="0.174533"/>
+  </joint>
+  <!-- Joint from document_6 to document_7 -->
+  <joint name="JR1" type="revolute">
+    <origin xyz="0.000224813 3.37778e-07 -0.424591" rpy="-7.19199e-17 -9.72694e-17 3.14159"/>
+    <parent link="document_6"/>
+    <child link="document_7"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_5 to document_6 -->
+  <joint name="JL1" type="revolute">
+    <origin xyz="-9.12752e-05 -0.045828 -0.017718" rpy="-1.5708 -1.5708 0"/>
+    <parent link="document_5"/>
+    <child link="document_6"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_4 to document_5 -->
+  <joint name="JL2" type="revolute">
+    <origin xyz="0.000114854 -0.034904 -0.0643026" rpy="1.5708 1.5708 0"/>
+    <parent link="document_4"/>
+    <child link="document_5"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-0.174533" upper="3.31613"/>
+  </joint>
+  <!-- Joint from document_3 to document_4 -->
+  <joint name="JL3" type="revolute">
+    <origin xyz="0.00115614 -0.089562 -0.0186999" rpy="-1.5708 1.5708 0"/>
+    <parent link="document_3"/>
+    <child link="document_4"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document_2 to document_3 -->
+  <joint name="JL4" type="revolute">
+    <origin xyz="5.93984e-05 0.00138048 -0.0893048" rpy="1.5708 7.66719e-17 -3.14159"/>
+    <parent link="document_2"/>
+    <child link="document_3"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-2.35619" upper="4.79616e-14"/>
+  </joint>
+  <!-- Joint from document to document_2 -->
+  <joint name="JL5" type="revolute">
+    <origin xyz="0.182721 -0.130643 0.314607" rpy="3.14159 -4.70081e-14 1.5708"/>
+    <parent link="document"/>
+    <child link="document_2"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Link document_15 -->
+  <link name="document_15">
+    <inertial>
+      <origin xyz="0.0438894 -0.000547538 0.00727978" rpy="0 0 0"/>
+      <mass value="0.315538"/>
+      <inertia ixx="4.99022e-05" ixy="1.87834e-07" ixz="-2.76517e-06" iyy="8.34191e-05" iyz="5.03594e-08" izz="9.75506e-05"/>
+    </inertial>
+    <!-- Part document_21 -->
+    <visual>
+      <origin xyz="0.184976 -0.150625 -0.00900047" rpy="-1.29223e-17 1.03432e-29 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document__21.stl"/>
+      </geometry>
+      <material name="document_21_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.184976 -0.150625 -0.00900047" rpy="-1.29223e-17 1.03432e-29 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/document__21.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part sts3215_03a_v1_15 -->
+    <visual>
+      <origin xyz="0.0463228 -0.000993955 0.00751154" rpy="-1.5708 -1.29223e-17 2.77556e-17"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_15_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0463228 -0.000993955 0.00751154" rpy="-1.5708 -1.29223e-17 2.77556e-17"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_16 -->
+  <link name="document_16">
+    <inertial>
+      <origin xyz="0.0531284 0.0114322 0.0174762" rpy="0 0 0"/>
+      <mass value="0.415745"/>
+      <inertia ixx="0.000482259" ixy="-0.000179034" ixz="4.73131e-05" iyy="0.000277448" iyz="6.68227e-05" izz="0.000575694"/>
+    </inertial>
+    <!-- Part sts3215_03a_v1_16 -->
+    <visual>
+      <origin xyz="0.0463026 -0.000114864 0.0225312" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+      <material name="sts3215_03a_v1_16_material">
+        <color rgba="0.501961 0.501961 0.501961 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0463026 -0.000114864 0.0225312" rpy="3.14159 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/sts3215_03a_v1.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part document_22 -->
+    <visual>
+      <origin xyz="-0.0253681 -0.0172752 -0.00900005" rpy="1.38191e-29 1.54074e-33 -7.64864e-30"/>
+      <geometry>
+        <mesh filename="package://assets/document__22.stl"/>
+      </geometry>
+      <material name="document_22_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.0253681 -0.0172752 -0.00900005" rpy="1.38191e-29 1.54074e-33 -7.64864e-30"/>
+      <geometry>
+        <mesh filename="package://assets/document__22.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link document_17 -->
+  <link name="document_17">
+    <inertial>
+      <origin xyz="0.000281658 0.018259 -0.0156058" rpy="0 0 0"/>
+      <mass value="0.0141213"/>
+      <inertia ixx="5.7674e-06" ixy="-2.4207e-08" ixz="2.14183e-07" iyy="2.88583e-06" iyz="2.02196e-06" izz="5.1769e-06"/>
+    </inertial>
+    <!-- Part document_23 -->
+    <visual>
+      <origin xyz="-0.191795 0.17907 0" rpy="3.14159 -0 -1.06647e-17"/>
+      <geometry>
+        <mesh filename="package://assets/document__23.stl"/>
+      </geometry>
+      <material name="document_23_material">
+        <color rgba="0.4 0.4 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.191795 0.17907 0" rpy="3.14159 -0 -1.06647e-17"/>
+      <geometry>
+        <mesh filename="package://assets/document__23.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from document_16 to document_17 -->
+  <joint name="JL7_b" type="revolute">
+    <origin xyz="0.0650026 -0.000114864 0.0350312" rpy="-1.5708 -1.41372 1.5708"/>
+    <parent link="document_16"/>
+    <child link="document_17"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-0.942478" upper="1.94289e-16"/>
+  </joint>
+  <!-- Joint from document_15 to document_16 -->
+  <joint name="JL7" type="revolute">
+    <origin xyz="0.0588228 -0.018694 0.00751154" rpy="-1.5708 -1.34737e-17 2.77556e-17"/>
+    <parent link="document_15"/>
+    <child link="document_16"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-1.5708" upper="1.5708"/>
+  </joint>
+  <!-- Joint from document to document_15 -->
+  <joint name="JL6" type="revolute">
+    <origin xyz="0.183572 -0.118152 0.265779" rpy="1.5708 1.5708 0"/>
+    <parent link="document"/>
+    <child link="document_15"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="-0.785398" upper="0.785398"/>
+  </joint>
+</robot>

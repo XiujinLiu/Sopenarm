@@ -1,0 +1,6 @@
+{
+    // Onshape URL of the assembly
+    "url": "https://cad.onshape.com/documents/d348afe2b42f430201bdc616/w/a2c3bebde9baca5c0095222c/e/d0e0ccfd6406d9685e487b6a",
+    // Output format
+    "output_format": "urdf"
+}
